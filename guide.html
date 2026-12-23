@@ -1,0 +1,385 @@
+<!DOCTYPE html><html lang="en" data-kit="own"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Agent eval casebook: picture guide</title>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Barlow+Condensed:wght@800&display=swap" rel="stylesheet"><style>/* Theme: OWN — Angshu's personal/generic look (portfolio, essays, research pages, strategy docs).
+   Source: _os/taste/TASTE.md reactions log, 2026-10-20 → 10-24.
+   Recorded: pale sage ground, near-black panels, ONE sage highlighter on short words only, white hairline boxes,
+   mono uppercase labels with a rule line, italic serif subtitle, poster headlines (heavy condensed uppercase),
+   black hero + number strip, no gradients, one accent.
+   My picks (log his reaction): body face Atkinson Hyperlegible, subtitle Instrument Serif italic, radius 6px. */
+
+[data-kit="own"] {
+  --bg: #E6EBE3; --surface: #FFFFFF; --surface-2: #F2F5EF; --line: #C9D2C3;
+  --ink: #121513; --ink-2: #4A524C; --ink-3: #7A847C;
+  --accent: #2F5D46; --accent-ink: #FFFFFF; --accent-soft: #D7E3D1;
+  --brand: #2F5D46; --brand-ink: #FFFFFF; --brand-soft: #D7E3D1;
+  --link: #2F5D46;
+  --info: #3D5F7A; --info-bg: #DCE5EC;
+  --panel: #131614; --panel-ink: #EEF1EA; --panel-ink-2: #9EA89F;
+  --mark: #CFE3A8;                       /* the sage highlighter: short words only, never a whole line */
+  --good: #2F6B4A; --good-bg: #DDEBDD;
+  --warn: #8A5F12; --warn-bg: #F1E6CF;
+  --bad:  #A33B2A; --bad-bg:  #F3DED8;
+
+  --font-display: "Barlow Condensed", "Arial Narrow", sans-serif;
+  --font-display-weight: 800; --font-display-case: uppercase; --font-display-track: 0;
+  --font-ui: "Atkinson Hyperlegible", -apple-system, "Segoe UI", sans-serif;
+  --font-sub: "Instrument Serif", Georgia, serif; --font-sub-style: italic;
+  --font-section: "Atkinson Hyperlegible", -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+
+  --radius-s: 4px; --radius-m: 6px; --radius-l: 8px;
+  --shadow: none;                        /* hairlines, not shadows */
+  --body-size: 16px; --body-lh: 1.6;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"])[data-kit="own"], :root:not([data-theme="light"]) [data-kit="own"] {
+    --bg: #121513; --surface: #1A1E1B; --surface-2: #202521; --line: #313833;
+    --ink: #E8ECE4; --ink-2: #A9B2AA; --ink-3: #7C867E;
+    --accent: #9CC9A9; --accent-ink: #121513; --accent-soft: #233229;
+    --brand: #9CC9A9; --brand-ink: #121513; --brand-soft: #233229; --link: #9CC9A9; --info: #9DB9D0; --info-bg: #1C2731;
+    --panel: #0B0D0C; --panel-ink: #E8ECE4; --panel-ink-2: #8F998F;
+    --mark: #46602F;
+    --good: #8BC9A0; --good-bg: #17271D; --warn: #DDB466; --warn-bg: #2C2313; --bad: #E39383; --bad-bg: #301a16;
+  }
+}
+:root[data-theme="dark"][data-kit="own"], :root[data-theme="dark"] [data-kit="own"] {
+  --bg: #121513; --surface: #1A1E1B; --surface-2: #202521; --line: #313833;
+  --ink: #E8ECE4; --ink-2: #A9B2AA; --ink-3: #7C867E;
+  --accent: #9CC9A9; --accent-ink: #121513; --accent-soft: #233229;
+    --brand: #9CC9A9; --brand-ink: #121513; --brand-soft: #233229; --link: #9CC9A9; --info: #9DB9D0; --info-bg: #1C2731;
+  --panel: #0B0D0C; --panel-ink: #E8ECE4; --panel-ink-2: #8F998F;
+  --mark: #46602F;
+  --good: #8BC9A0; --good-bg: #17271D; --warn: #DDB466; --warn-bg: #2C2313; --bad: #E39383; --bad-bg: #301a16;
+}
+/* Shared components. Every value comes from a theme token (theme-tap.css or theme-own.css).
+   Rule from the taste file: author the grammar, not the screens. No hard-coded colors below. */
+
+*{box-sizing:border-box} html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:var(--body-size)/var(--body-lh) var(--font-ui);-webkit-font-smoothing:antialiased}
+a{color:var(--link);text-decoration:none} a:hover{text-decoration:underline}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+.wrap{max-width:1200px;margin:0 auto;padding:32px 16px 96px}
+.section{margin-top:64px}
+
+/* Type */
+.label{font:600 12px/1.2 var(--font-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3);display:flex;align-items:center;gap:12px;margin:0 0 12px;max-width:none}
+.label::after{content:"";flex:1;height:1px;background:var(--line)}            /* mono label with a rule line */
+.label.plain::after{display:none}
+.poster{font-family:var(--font-display);font-weight:var(--font-display-weight);text-transform:var(--font-display-case);letter-spacing:var(--font-display-track);font-size:clamp(36px,6vw,72px);line-height:.98;margin:0 0 16px;text-wrap:balance}
+.h2{font:600 clamp(22px,2.6vw,28px)/1.2 var(--font-ui);letter-spacing:-.01em;margin:0 0 12px}
+.sub{font-family:var(--font-sub);font-style:var(--font-sub-style);font-size:clamp(18px,2vw,22px);color:var(--ink-2);margin:0 0 16px;max-width:60ch}
+.mark{background:var(--mark);padding:0 .2em;border-radius:2px;box-decoration-break:clone;-webkit-box-decoration-break:clone}  /* short words only */
+p{max-width:72ch;margin:0 0 12px}
+.muted{color:var(--ink-2)} .faint{color:var(--ink-3)}
+
+/* Page header (product) */
+.pagehead{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;padding-bottom:16px;border-bottom:1px solid var(--line);margin-bottom:24px}
+.pagehead h1{font:600 22px/1.2 var(--font-ui);margin:4px 0}
+
+/* Hero band + number strip ("open on the numbers") */
+.hero{background:var(--panel);color:var(--panel-ink);border-radius:var(--radius-l);padding:40px 32px}
+.hero .label{color:var(--panel-ink-2)} .hero .label::after{background:color-mix(in srgb,var(--panel-ink) 18%,transparent)}
+.hero .sub{color:var(--panel-ink-2)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));border-top:1px solid color-mix(in srgb,var(--panel-ink) 18%,transparent);margin-top:24px}
+.stat{padding:16px 16px 0 0}
+.stat b{display:block;font-family:var(--font-display);font-weight:var(--font-display-weight);font-size:44px;line-height:1}
+.stat span{font-size:13px;color:var(--panel-ink-2)}
+
+/* Boxes and cards */
+.box{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-m);padding:20px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.kpi .v{font:600 32px/1.1 var(--font-ui);margin:4px 0}
+.kpi .v.display{font-family:var(--font-display);font-weight:var(--font-display-weight)}
+.insight h3{font:600 17px/1.3 var(--font-ui);margin:0 0 6px}
+
+/* Pills, buttons, tabs */
+.pill{display:inline-block;font:600 12px/1 var(--font-ui);padding:5px 9px;border-radius:99px;background:var(--surface-2);color:var(--ink-2)}
+.pill.good{background:var(--good-bg);color:var(--good)} .pill.warn{background:var(--warn-bg);color:var(--warn)} .pill.bad{background:var(--bad-bg);color:var(--bad)}
+.btn{display:inline-flex;align-items:center;gap:8px;font:600 14px/1 var(--font-ui);padding:10px 16px;border-radius:var(--radius-s);border:1px solid transparent;cursor:pointer;transition:background .15s ease-out}
+.btn.primary{background:var(--accent);color:var(--accent-ink)}
+.btn.secondary{background:var(--surface);color:var(--ink);border-color:var(--line)}
+.btn.ghost{background:transparent;color:var(--accent)}
+.tabs{display:flex;gap:4px;border-bottom:1px solid var(--line)}
+.tab{font:500 14px var(--font-ui);padding:10px 14px;color:var(--ink-2);border-bottom:2px solid transparent;margin-bottom:-1px;cursor:pointer;background:none;border-top:0;border-left:0;border-right:0}
+.tab[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--accent)}
+
+/* Table */
+.table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-m);overflow:hidden;font-size:14px}
+.table th{font:600 11px var(--font-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3);text-align:left;padding:12px 16px;border-bottom:1px solid var(--line);background:var(--surface-2)}
+.table td{padding:16px;border-bottom:1px solid var(--line);vertical-align:top}
+.table tr:last-child td{border-bottom:0}
+
+/* Callout, timeline, agent summary */
+.callout{border-left:3px solid var(--accent);background:var(--accent-soft);padding:14px 18px;border-radius:0 var(--radius-s) var(--radius-s) 0}
+.timeline{display:grid;gap:0;border-left:1px solid var(--line);margin-left:6px}
+.tl{position:relative;padding:0 0 20px 20px}
+.tl::before{content:"";position:absolute;left:-6px;top:4px;width:11px;height:11px;border-radius:50%;background:var(--surface);border:2px solid var(--accent)}
+.tl .d{font:600 11px var(--font-mono);letter-spacing:.08em;color:var(--ink-3);text-transform:uppercase}
+.agent li{list-style:none;display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}
+.agent ul{margin:0;padding:0} .agent li:last-child{border-bottom:0}
+
+/* Bar meter (data as picture, smallest unit) */
+.meter{height:8px;background:var(--surface-2);border-radius:99px;overflow:hidden}
+.meter i{display:block;height:100%;background:var(--accent)}
+
+@media (max-width:600px){.hero{padding:28px 20px}.stat b{font-size:34px}.table td,.table th{padding:10px}}
+
+/* ===== Experience Studio patterns (from Colby's mockups, 24 Oct) ===== */
+
+/* Canvas: an experience preview. Inside it, the customer's brand becomes the accent. */
+.canvas{--accent:var(--brand);--accent-ink:var(--brand-ink);--accent-soft:var(--brand-soft);background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-m);overflow:hidden}
+.canvas-bar{display:flex;align-items:center;gap:20px;padding:12px 20px;border-bottom:1px solid var(--line);font-size:13px;color:var(--ink-2)}
+.canvas-bar .wordmark{font:600 13px var(--font-ui);letter-spacing:.35em;color:var(--ink)}
+.canvas-bar a{color:var(--ink-2)} .canvas-bar a[aria-current]{color:var(--ink);font-weight:600;border-bottom:2px solid var(--accent);padding-bottom:10px;margin-bottom:-13px}
+.canvas-body{padding:20px}
+.canvas .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media (max-width:1100px){.hero-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.canvas .grid{grid-template-columns:1fr}}
+.h2.section{font-family:var(--font-section);font-weight:500;letter-spacing:-.01em}
+
+/* Photo hero with a left text scrim (the only gradient the grammar allows) */
+.hero-photo{position:relative;min-height:300px;padding:36px 32px 104px;color:#fff;background:linear-gradient(90deg,rgba(10,14,20,.72) 0%,rgba(10,14,20,.38) 45%,rgba(10,14,20,0) 75%),var(--img,#3a4656) center/cover}
+.hero-photo .eyebrow{font-size:13px;opacity:.85;margin:0 0 8px}
+.hero-photo h2{font-family:var(--font-section);font-weight:500;font-size:clamp(32px,4.4vw,52px);line-height:1.02;margin:0 0 14px;max-width:14ch;letter-spacing:-.015em}
+.hero-photo p{max-width:40ch;opacity:.92;margin:0}
+.hero-photo .play{position:absolute;right:20px;top:20px;display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.18);backdrop-filter:blur(6px);color:#fff;border-radius:99px;padding:8px 14px;font-size:13px}
+.hero-kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:-64px 20px 0;position:relative}
+
+/* KPI with mini chart */
+.kpi-mini{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-s);padding:12px 12px;box-shadow:var(--shadow)}
+.kpi-mini b{display:block;font:600 22px/1.1 var(--font-ui)}
+.kpi-mini .delta{display:block;margin-top:2px}
+.kpi-mini span{font-size:13px;color:var(--ink-2)}
+.delta{font:600 12px var(--font-ui);color:var(--good)} .delta.down{color:var(--bad)}
+.spark{display:flex;align-items:flex-end;gap:3px;height:28px;margin-top:8px}
+.spark i{flex:1;background:var(--info-bg);border-radius:2px 2px 0 0}
+.spark i:last-child,.spark i.hi{background:var(--info)}
+svg.sparkline{display:block;width:100%;height:28px;margin-top:8px;color:var(--info)}
+
+/* Soft icon chips */
+.chip-icon{width:36px;height:36px;border-radius:50%;display:inline-grid;place-items:center;flex:none;font-size:17px;background:var(--surface-2);color:var(--ink-2)}
+.chip-icon.good{background:var(--good-bg);color:var(--good)} .chip-icon.info{background:var(--info-bg);color:var(--info)}
+.chip-icon.warn{background:var(--warn-bg);color:var(--warn)} .chip-icon.bad{background:var(--bad-bg);color:var(--bad)}
+.insight-row{display:flex;gap:12px;align-items:flex-start}
+.canvas .insight-row{flex-direction:column;gap:10px}
+
+/* App shell */
+.app{display:grid;grid-template-columns:220px 1fr;min-height:560px;border:1px solid var(--line);border-radius:var(--radius-m);overflow:hidden;background:var(--bg)}
+.side{background:var(--surface-2);border-right:1px solid var(--line);padding:18px 12px;display:flex;flex-direction:column;gap:14px}
+.side .logo{font:700 22px var(--font-ui);padding:0 8px;color:var(--ink)}
+.workspace{display:flex;align-items:center;gap:8px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-s);padding:8px 10px;font:600 13px var(--font-ui)}
+.workspace .ws{width:22px;height:22px;border-radius:5px;display:grid;place-items:center;background:var(--brand);color:var(--brand-ink);font-size:11px}
+.nav{display:grid;gap:2px}
+.nav a{display:flex;align-items:center;gap:10px;padding:8px 10px;border-radius:var(--radius-s);color:var(--ink-2);font:500 14px var(--font-ui);text-decoration:none}
+.nav a:hover{background:var(--surface)} .nav a[aria-current]{background:var(--surface);color:var(--ink);font-weight:600;box-shadow:inset 0 0 0 1px var(--line)}
+.assistant{margin-top:auto;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-m);padding:14px;font-size:13px;color:var(--ink-2)}
+.assistant b{display:block;color:var(--ink);font-size:14px;margin-bottom:4px}
+.main{padding:24px;overflow:hidden}
+
+/* Stepper */
+.stepper{display:flex;gap:6px;flex-wrap:wrap;list-style:none;margin:0 0 20px;padding:0}
+.stepper li{display:flex;align-items:center;gap:8px;font:500 13px var(--font-ui);color:var(--ink-3);padding:6px 12px 6px 6px;border:1px solid var(--line);border-radius:99px;background:var(--surface)}
+.stepper li span{width:22px;height:22px;border-radius:50%;display:grid;place-items:center;font-size:12px;border:1px solid var(--line)}
+.stepper li[aria-current]{color:var(--ink);border-color:var(--accent)} .stepper li[aria-current] span{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.stepper li.done span{background:var(--good-bg);color:var(--good);border-color:transparent}
+
+/* List card with status */
+.listcard{display:flex;gap:14px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-m);padding:14px 16px;cursor:pointer}
+.listcard[aria-selected="true"]{border-color:var(--info);box-shadow:0 0 0 3px var(--info-bg)}
+.listcard .t{font:600 15px var(--font-ui);color:var(--ink)} .listcard .s{font-size:13px;color:var(--ink-2)}
+.listcard .meta{display:flex;gap:14px;font-size:12.5px;color:var(--ink-3);margin-top:4px}
+.listcard .chev{margin-left:auto;color:var(--ink-3)}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--ink-3);margin-right:6px;vertical-align:1px}
+.dot.good{background:var(--good)} .dot.warn{background:var(--warn)}
+
+/* Brand identity block */
+.wordmark-lg{font:500 28px var(--font-ui);letter-spacing:.4em;padding:18px 0}
+.swatch-row{display:flex;gap:8px} .swatch-row i{width:44px;height:30px;border-radius:5px;border:1px solid var(--line)}
+.tags{display:flex;flex-wrap:wrap;gap:6px} .tag{font:500 12.5px var(--font-ui);padding:5px 10px;border:1px solid var(--line);border-radius:var(--radius-s);background:var(--surface);color:var(--ink-2)}
+.imggrid{display:grid;grid-template-columns:repeat(4,1fr);gap:6px} .imggrid i{aspect-ratio:1;border-radius:6px;background:var(--surface-2) center/cover}
+
+/* Theme picker */
+.themes{display:grid;gap:8px}
+.theme{display:flex;align-items:center;gap:12px;padding:6px;border:1px solid var(--line);border-radius:var(--radius-s);background:var(--surface);font:500 13px var(--font-ui);cursor:pointer}
+.theme i{width:72px;height:40px;border-radius:5px;flex:none}
+.theme[aria-pressed="true"]{border-color:var(--info);box-shadow:0 0 0 3px var(--info-bg)}
+
+/* AI suggestion list */
+.suggest{display:grid;gap:6px}
+.suggest button{display:flex;align-items:center;gap:10px;text-align:left;font:500 13px var(--font-ui);color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-s);padding:9px 12px;cursor:pointer}
+.suggest button:hover{border-color:var(--ink-3)} .suggest button span{color:var(--info)}
+
+/* Table extras */
+.logo{width:24px;height:24px;border-radius:6px;display:inline-grid;place-items:center;font:700 11px var(--font-ui);background:var(--surface-2);color:var(--ink-2);margin-right:10px;vertical-align:middle}
+.up{color:var(--good);font-weight:600} .up::before{content:"↗ "} .down{color:var(--bad);font-weight:600} .down::before{content:"↘ "}
+.source{display:block;font:500 11.5px var(--font-ui);color:var(--ink-3);margin-top:6px}   /* "as of / source" on every number */
+
+@media (max-width:760px){.app{grid-template-columns:1fr}.side{display:none}.hero-kpis{margin:-48px 12px 0}}
+
+/* ===== Floating minimalism layouts (24 Oct). Work in any kit; designed for data-kit="float". ===== */
+.fl-section{padding:clamp(72px,12vw,160px) 0}
+.fl{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:clamp(12px,2vw,28px);align-items:start}
+.fl-text{grid-column:2 / span 4;align-self:end}
+.fl-text.right{grid-column:8 / span 4}
+.fl-img{grid-column:7 / span 5;aspect-ratio:4/5;background:var(--surface-2) center/cover}
+.fl-img.wide{grid-column:5 / span 8;aspect-ratio:16/10}
+.fl-img.small{grid-column:2 / span 3;aspect-ratio:3/4;margin-top:clamp(48px,10vw,140px)}
+.fl-img.left{grid-column:1 / span 5}
+.fl-lift{margin-top:clamp(-120px,-8vw,-48px)}
+.fl-drop{margin-top:clamp(48px,8vw,120px)}
+.fl-display{font-family:var(--font-display);font-weight:var(--font-display-weight);letter-spacing:var(--font-display-track);font-size:clamp(40px,6.5vw,92px);line-height:1;margin:0 0 20px;text-wrap:balance}
+.fl-caption{font:500 11.5px/1.5 var(--font-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3);margin-top:12px}
+.fl-quiet{color:var(--ink-2);max-width:34ch}
+.fl-link{font:500 14px var(--font-ui);color:var(--ink);border-bottom:1px solid var(--ink-3);padding-bottom:2px;text-decoration:none}
+.fl-link:hover{border-color:var(--ink);text-decoration:none}
+@media (max-width:760px){.fl>*{grid-column:1 / -1 !important;margin-top:0}.fl-img{margin-top:28px!important}.fl-lift{margin-top:0}}
+
+/* ===== 2026 trends (27 Oct, see trends-2026.md). Token-only. ===== */
+/* Kinetic typography: headlines only. Needs a variable display font with wdth/wght (Anybody); falls back to static.
+   Markup: <h1 class="poster kinetic"><span class="kw" style="--i:0">Word </span>...</h1>; JS adds .go on load.
+   Letters that assemble: <span class="kl" style="--i:0;--o:-2;--r:8">c</span> inside .kinetic. */
+.kinetic{font-variation-settings:'wdth' 62,'wght' 800}
+.kinetic .kw{display:inline-block;white-space:pre;opacity:0;transform:translateY(.35em);font-variation-settings:'wdth' 50,'wght' 150}
+.kinetic .kl{display:inline-block;transform:translateX(calc(var(--o,0)*1em)) rotate(calc(var(--r,0)*1deg));opacity:.35}
+.kinetic.go .kw{opacity:1;transform:none;font-variation-settings:'wdth' 62,'wght' 800;transition:opacity .5s ease-out,transform .7s cubic-bezier(.2,.8,.2,1),font-variation-settings .9s cubic-bezier(.2,.8,.2,1);transition-delay:calc(var(--i,0)*70ms)}
+.kinetic.go .kl{transform:none;opacity:1;transition:transform 1.1s cubic-bezier(.2,.9,.2,1),opacity .6s;transition-delay:calc(600ms + var(--i,0)*35ms)}
+.kinetic-h2{font-variation-settings:'wdth' 50,'wght' 200;opacity:.4;transition:font-variation-settings .9s cubic-bezier(.2,.8,.2,1),opacity .6s}
+.kinetic-h2.go{font-variation-settings:'wdth' 62,'wght' 800;opacity:1}
+.still .kinetic .kw,.still .kinetic .kl,.still .kinetic-h2{opacity:1;transform:none;font-variation-settings:'wdth' 62,'wght' 800;transition:none}
+@media (prefers-reduced-motion:reduce){.kinetic .kw,.kinetic .kl,.kinetic-h2{opacity:1;transform:none;font-variation-settings:'wdth' 62,'wght' 800}}
+
+/* Micro-interactions: functional moments only */
+.press{transition:transform .12s ease-out,background .15s ease-out}
+.press:hover{transform:translateY(-1px)} .press:active{transform:translateY(1px) scale(.98)}
+.check-draw{width:22px;height:22px;stroke:var(--good);stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.check-draw path{stroke-dasharray:30;stroke-dashoffset:30}
+.done .check-draw path{stroke-dashoffset:0;transition:stroke-dashoffset .45s cubic-bezier(.2,.8,.2,1)}
+.pulse-wait{display:inline-flex;gap:4px} .pulse-wait i{width:6px;height:6px;border-radius:50%;background:var(--ink-3);animation:pw 1s infinite ease-in-out}
+.pulse-wait i:nth-child(2){animation-delay:.15s} .pulse-wait i:nth-child(3){animation-delay:.3s}
+@keyframes pw{0%,100%{opacity:.25;transform:none}50%{opacity:1;transform:translateY(-2px)}}
+
+/* Organic: one curved section divider, sparingly */
+.curve{display:block;width:100%;height:clamp(28px,5vw,64px);background:var(--panel);-webkit-mask:radial-gradient(120% 100% at 50% 0,#000 70%,transparent 71%);mask:radial-gradient(120% 100% at 50% 0,#000 70%,transparent 71%)}
+
+/* Neo-brutal card */
+.brut{background:var(--surface);border:2.5px solid var(--ink);border-radius:var(--radius-s);box-shadow:5px 5px 0 var(--ink);padding:18px}
+
+/* ── Reference patterns, 6 Dec 2026 (from the Lindy / TypeSafe / Every teardown). Token-only: they work in every kit,
+      and read best in their home kit (Paper / Zine / Night). ───────────────────────────────────────────────────── */
+
+/* PAPER: the product is the hero. A prompt box with example chips instead of a sign-up form. */
+.prompt{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-l);box-shadow:var(--shadow);padding:18px 18px 14px;max-width:640px;margin:0 auto}
+.prompt textarea{width:100%;min-height:64px;border:0;resize:none;background:transparent;color:var(--ink);font:400 17px/1.5 var(--font-ui);outline:none}
+.prompt textarea::placeholder{color:var(--ink-3)}
+.prompt .row{display:flex;justify-content:flex-end}
+.chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;max-width:640px;margin:16px auto 0}
+.chips button{font:500 13px var(--font-ui);padding:7px 13px;border-radius:999px;border:0;background:var(--accent-soft);color:var(--ink);cursor:pointer}
+.chips button:hover{background:color-mix(in srgb,var(--accent-soft) 70%,var(--ink) 8%)}
+.trustline{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-top:14px;font:500 12.5px var(--font-ui);color:var(--ink-2)}
+.trustline span::before{content:"●";color:var(--brand);margin-right:6px;font-size:9px;vertical-align:2px}
+
+/* PAPER: the job-description card. Turns a feature list into a format every buyer already reads. */
+.jd{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-m);box-shadow:var(--shadow);padding:28px 30px}
+.jd .eyebrow{font:600 11px var(--font-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--link);margin:0 0 6px}
+.jd h3{font:var(--font-display-weight) clamp(28px,3.4vw,40px)/1.05 var(--font-display);letter-spacing:var(--font-display-track);margin:0 0 6px}
+.jd .meta{font-size:12.5px;color:var(--ink-3);margin:0 0 14px}
+.jd .lede{margin:0 0 18px;padding-bottom:18px;border-bottom:1px solid var(--line)}
+.jd dl{display:grid;grid-template-columns:130px 1fr;gap:14px 20px;margin:0}
+.jd dt{font:600 10.5px var(--font-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--link);padding-top:3px}
+.jd dd{margin:0;font-size:14px}
+.jd dd ul{margin:0;padding-left:18px}
+.jd dd.first{font:italic 400 17px/1.4 var(--font-sub)}
+.rolelist{list-style:none;margin:0;padding:0}
+.rolelist li{font:400 20px var(--font-display);color:var(--ink-3);padding:9px 0;border-bottom:1px solid var(--line);cursor:pointer;display:flex;justify-content:space-between}
+.rolelist li[aria-current="true"]{color:var(--ink);border-bottom-color:var(--brand)}
+.rolelist li[aria-current="true"]::after{content:"→"}
+
+/* ZINE: the oversized headline. One sentence, set as a poster that fills the width. */
+.oversize{font-family:var(--font-display);font-weight:var(--font-display-weight);letter-spacing:var(--font-display-track);font-size:clamp(56px,11vw,150px);line-height:.88;margin:0;text-wrap:balance}
+.band{background:var(--panel);color:var(--panel-ink);padding:56px 32px}
+.band .label{color:var(--panel-ink-2)} .band .label::after{background:color-mix(in srgb,var(--panel-ink) 25%,transparent)}
+.cols3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:32px}
+.cols3 > div{border-left:1px solid currentColor;padding-left:14px}
+.cols3 .k{font:500 11px var(--font-mono);margin:0 0 18px;opacity:.8}
+
+/* ZINE: the benchmark race. Two rows, same task, cost and time side by side. Always pair with .footnote. */
+.race{border:1px solid var(--ink);background:var(--surface)}
+.race .lane{display:grid;grid-template-columns:140px 1fr 120px 110px;align-items:center;gap:14px;padding:14px 16px;border-bottom:1px solid var(--line);font:500 13px var(--font-mono)}
+.race .lane:last-child{border-bottom:0}
+.race .bar{height:10px;background:var(--surface-2)} .race .bar i{display:block;height:100%;background:var(--ink)}
+.race .lane.win .bar i{background:var(--brand)}
+.race .who{font:600 14px var(--font-ui)}
+.footnote{font:500 11.5px/1.5 var(--font-mono);color:var(--ink-3);max-width:70ch;margin-top:10px}
+.footnote::before{content:"* "}
+.bignum{font:var(--font-display-weight) clamp(48px,7vw,96px)/.9 var(--font-display);letter-spacing:var(--font-display-track)}
+
+/* ZINE: terminal pop-up for news. Use once per page. */
+.term{display:inline-block;border:1px solid var(--ink);background:var(--surface-2);box-shadow:3px 3px 0 var(--ink);font:400 15px/1.35 "VT323",var(--font-mono);min-width:260px}
+.term .t{background:var(--ink);color:var(--bg);padding:2px 8px}
+.term .b{padding:8px 12px;text-align:center}
+.term a{color:var(--ink)}
+
+/* NIGHT: editorial grid. Image, kicker, serif title, byline with a face. One illustration style for all images. */
+.ed-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:28px}
+.ed-card{display:flex;flex-direction:column;gap:10px;color:inherit;text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:16px}
+.ed-card .art{aspect-ratio:4/3;border-radius:2px;background:var(--surface-2) center/cover}
+.ed-card .kick{font:600 11px var(--font-ui);letter-spacing:.06em;text-transform:uppercase;color:var(--ink-2)}
+.ed-card h3{font:var(--font-display-weight) 22px/1.2 var(--font-display);letter-spacing:-.01em;margin:0}
+.ed-card:hover h3{text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
+.byline{display:flex;align-items:center;gap:8px;font:600 11.5px var(--font-ui);letter-spacing:.05em;text-transform:uppercase;color:var(--ink)}
+.byline i{width:22px;height:22px;border-radius:50%;background:var(--surface-2);display:inline-block}
+.wordmark{font:400 clamp(40px,6vw,64px)/1 var(--font-display);letter-spacing:.06em;text-align:center;margin:0}
+.wordmark em{font-style:italic;letter-spacing:0}
+
+/* NIGHT: docked "explore" panel. A bundle's other products, one row each. Collapsible; never more than 4 rows. */
+.dock{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-m);padding:14px;max-width:320px;font-size:13px}
+.dock .label{font-size:10.5px}
+.dock a{display:flex;justify-content:space-between;gap:10px;padding:10px 4px;color:var(--ink);text-decoration:none;border-bottom:1px solid var(--line)}
+.dock a:last-of-type{border-bottom:0}
+.dock .cta{display:block;width:100%;margin-top:10px;text-align:center;border:1px solid var(--ink-3);border-radius:var(--radius-s);padding:9px;background:transparent;color:var(--ink);font:500 13px var(--font-ui)}
+
+@media (max-width:720px){.jd dl{grid-template-columns:1fr}.race .lane{grid-template-columns:1fr 1fr}.cols3{grid-template-columns:1fr}}
+
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Atkinson Hyperlegible',sans-serif;font-size:18px;line-height:1.5}
+.gw{max-width:1040px;margin:0 auto;padding:36px 24px 64px}
+.gw h1{font:800 clamp(40px,6.4vw,70px)/1 'Barlow Condensed',sans-serif;text-transform:uppercase;margin:0 0 12px;max-width:17ch}
+.gw h2{font:800 34px/1.1 'Barlow Condensed',sans-serif;margin:52px 0 6px}
+.gw p{max-width:66ch;margin:0 0 14px}
+.fig{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:18px;margin:16px 0}
+.fig svg{display:block;width:100%;height:auto}
+svg text{font-family:'Atkinson Hyperlegible',sans-serif;fill:var(--ink)}
+.q{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:16px 0}
+.q>div{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:16px 18px}
+.q b{display:block;font:800 26px/1.1 'Barlow Condensed',sans-serif;margin-bottom:6px}
+.q .go{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.q span{display:block}
+ol.d{padding-left:22px;max-width:66ch}ol.d li{margin-bottom:10px}
+.foot{color:var(--ink-2);font-size:16px;border-top:1px solid var(--line);padding-top:14px;margin-top:44px}
+a{color:var(--link)}
+@media(max-width:680px){.q{grid-template-columns:1fr}.fig{overflow-x:auto}.fig svg{min-width:620px}}
+</style></head><body><main class="gw">
+<h1>Why an agent gives wrong answers, and proof each fix works.</h1>
+<p>A small agent answers ad-reporting questions by calling tools. Version 1 has five bugs in its tools and prompt, not in the model, and a scored test shows each one before and after its fix.</p>
+<div class="fig"><svg viewBox="0 0 960 160" role="img" aria-label="Question, agent, tools, answer, grader"><rect x="4" y="20" width="168" height="84" rx="6" style="fill:var(--surface-2);stroke:var(--line)"/><text x="88.0" y="56" text-anchor="middle" font-size="21" font-weight="700">Question</text><text x="88.0" y="82" text-anchor="middle" font-size="14.5">"spend last month?"</text><path d="M175 62h20m-7 -6l7 6l-7 6" style="fill:none;stroke:var(--ink);stroke-width:2"/><rect x="196" y="20" width="168" height="84" rx="6" style="fill:var(--surface-2);stroke:var(--line)"/><text x="280.0" y="56" text-anchor="middle" font-size="21" font-weight="700">Agent</text><text x="280.0" y="82" text-anchor="middle" font-size="14.5">Claude picks a tool</text><path d="M367 62h20m-7 -6l7 6l-7 6" style="fill:none;stroke:var(--ink);stroke-width:2"/><rect x="388" y="20" width="168" height="84" rx="6" style="fill:var(--accent);stroke:var(--line)"/><text x="472.0" y="56" text-anchor="middle" font-size="21" font-weight="700" style="fill:var(--accent-ink)">Tools</text><text x="472.0" y="82" text-anchor="middle" font-size="14.5" style="fill:var(--accent-ink)">5 bugs live here</text><path d="M559 62h20m-7 -6l7 6l-7 6" style="fill:none;stroke:var(--ink);stroke-width:2"/><rect x="580" y="20" width="168" height="84" rx="6" style="fill:var(--surface-2);stroke:var(--line)"/><text x="664.0" y="56" text-anchor="middle" font-size="21" font-weight="700">Answer</text><text x="664.0" y="82" text-anchor="middle" font-size="14.5">one number</text><path d="M751 62h20m-7 -6l7 6l-7 6" style="fill:none;stroke:var(--ink);stroke-width:2"/><rect x="772" y="20" width="168" height="84" rx="6" style="fill:var(--accent);stroke:var(--line)"/><text x="856.0" y="56" text-anchor="middle" font-size="21" font-weight="700" style="fill:var(--accent-ink)">Grader</text><text x="856.0" y="82" text-anchor="middle" font-size="14.5" style="fill:var(--accent-ink)">vs true number</text><text x="480" y="146" text-anchor="middle" font-size="16">The model is the same in both versions. Only the dark tool layer changes.</text></svg></div>
+<p>Each of 15 questions has a true answer computed from the data. An answer counts as right within 0.5%, or must say "no data" when there is none.</p>
+<h2>The five bugs</h2>
+<div class="q">
+<div><b>Wrong month</b><span>The prompt never says today's date, so "last month" can mean any month.</span></div>
+<div><b>Spend 100x too high</b><span>Cost comes back in cents in a field just called cost.</span></div>
+<div><b>Totals from part of the data</b><span>The tool stops at 50 rows without saying so.</span></div>
+<div><b>"$0" that means two other things</b><span>A channel that doesn't exist, and a database timeout, both come back as an empty list.</span></div>
+</div>
+<p><strong>From the build check:</strong> for "total revenue, all channels, October to November", 305 rows exist. Version 1 hands the agent 50. The data is invented (fixed seed), so the numbers are realistic in shape, not real.</p>
+<h2>The check: does the fix actually change the answer?</h2>
+<div class="fig"><svg viewBox="0 0 960 130" role="img" aria-label="Rows that exist 305, rows the tool returned 50"><text x="0" y="38" font-size="17" font-weight="700">Rows that exist</text><rect x="190" y="14" width="610" height="36" rx="4" style="fill:var(--surface-2);stroke:var(--line)"/><text x="495" y="38" text-anchor="middle" font-size="16">305</text><text x="0" y="92" font-size="17" font-weight="700">Rows v1 returns</text><rect x="190" y="68" width="100" height="36" rx="4" style="fill:var(--accent)"/><text x="240" y="92" text-anchor="middle" font-size="16" font-weight="700" style="fill:var(--accent-ink)">50</text><text x="300" y="92" font-size="15">and says nothing about the other 255</text></svg></div>
+<p>Not yet known. The model may notice some bugs and work around them. If a bug never causes a wrong answer, the casebook says so; that is a result too.</p>
+<h2>What it will not do</h2>
+<p>It does not test the model's intelligence or compare models. It uses no real company data and connects to nothing. It has not been run on the real model yet: only on a fake one that tests the wiring.</p>
+<h2>What you need to do</h2>
+<ol>
+<li><strong>Confirm</strong> the API key in your shell is the one you mean to bill.</li>
+<li><strong>Approve</strong> the paid run: 30 runs under $1, or 105 runs about $2 to $3.</li>
+<li><strong>Decide</strong> on a public GitHub repo and a portfolio card once the results are in.</li>
+</ol>
+<p class="foot">Full detail is in <a href="README.md">README.md</a>. Open it when you want to run it yourself or see which file does what.</p>
+</main></body></html>
